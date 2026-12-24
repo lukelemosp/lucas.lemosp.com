@@ -5,7 +5,6 @@
  * ou `{ pt, en, es }`. Datas são `YYYY-MM` e são formatadas no idioma do visitante.
  *
  * Para adicionar uma rede social: inclua um item em `socials`.
- * Para adicionar um projeto: inclua um item em `projects`.
  * Para adicionar um app (com sub-páginas): inclua um item em `apps`.
  * Para adicionar uma página no menu: inclua um nó em `buildNav()`.
  */
@@ -80,22 +79,6 @@ export const sideQuest = {
     es: 'de videojuegos, series, películas y documentales.',
   } as Text,
 };
-
-/* ------------------------------------------------------------------ */
-/* Projetos corporativos (home)                                        */
-/* ------------------------------------------------------------------ */
-
-export type Project = { id: string; icon: IconName; title: Text; org: Text; year: string; summary: Text; tags: L<string[]> | string[] };
-
-const LOREM = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.';
-
-// TODO: substituir os placeholders pelos descritivos reais (PT, EN e ES).
-// Cuidado com dados internos: evite nomes de clientes, números e detalhes sem autorização da empresa.
-export const projects: Project[] = [
-  { id: 'proj-1', icon: 'layers', title: 'Lorem ipsum dolor', org: 'Lorem Ipsum S.A.', year: '2026', summary: LOREM, tags: ['Salesforce', 'Lorem', 'Ipsum'] },
-  { id: 'proj-2', icon: 'spark', title: 'Consectetur adipiscing', org: 'Lorem Ipsum S.A.', year: '2025', summary: LOREM, tags: ['Agentforce', 'Lorem', 'Dolor'] },
-  { id: 'proj-3', icon: 'flow', title: 'Sed do eiusmod', org: 'Lorem Ipsum S.A.', year: '2024', summary: LOREM, tags: ['CI/CD', 'Lorem', 'Amet'] },
-];
 
 /* ------------------------------------------------------------------ */
 /* Certificações, competências, idiomas                                */

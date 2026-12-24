@@ -227,16 +227,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: auto; align-content: stretch; gap: 12px; min-height: 0; }
 .t-now { grid-column: span 4; } .t-side { grid-column: span 2; }
 .t-cert, .t-skill, .t-lang, .t-edu { grid-column: span 3; }
-.t-proj { grid-column: span 6; }
-.proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
-.proj { display: flex; flex-direction: column; padding: 12px 14px; border-radius: var(--r-lg); background: var(--chip); min-width: 0; }
-.proj-head { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.proj-head > div { min-width: 0; }
-.proj .ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: none; background: var(--surface-solid); color: var(--accent-text); box-shadow: var(--shadow-sm); }
-.proj .ic .icon { width: 17px; height: 17px; }
-.proj-txt { margin-top: 10px; font-size: 13px; line-height: 1.45; color: var(--fg2); }
-.proj .tags { margin-top: auto; padding-top: 10px; }
-.proj .tag { background: var(--surface-solid); }
 .now-body { display: flex; gap: 16px; align-items: flex-start; }
 .co-logo { width: 52px; height: 52px; border-radius: 14px; flex: none; display: grid; place-items: center; background: var(--surface-solid); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--accent-text); font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
 .now-role { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }

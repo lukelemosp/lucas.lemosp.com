@@ -6,7 +6,7 @@ import { AnimArticle, item, NumText, press, SPRING_SNAPPY } from '../components/
 import { useToast } from '../components/Toast';
 import { startZoom } from '../components/zoom';
 import {
-  certifications, current, highlights, languages, profile, projects, routes, sideQuest, skills, socials, education,
+  certifications, current, highlights, languages, profile, routes, sideQuest, skills, socials, education,
 } from '../content/site';
 import { useLocale } from '../i18n/LocaleProvider';
 
@@ -107,23 +107,6 @@ export function Home() {
           <div className="tile-head"><Icon name="gamepad" /><span className="eyebrow">{t.home.parallel}</span></div>
           <div className="side-big"><NumText text={sideQuest.years} /><small>{t.home.years}</small></div>
           <p className="side-txt"><b>{l(sideQuest.title)}</b> {l(sideQuest.detail)}</p>
-        </AnimArticle>
-
-        <AnimArticle className="card tile t-proj" {...item}>
-          <div className="tile-head"><Icon name="folder" /><span className="eyebrow">{t.home.projects}</span></div>
-          <div className="proj-grid">
-            {projects.map((p) => (
-              <div className="proj" key={p.id}>
-                <div className="proj-head">
-                  <span className="ic"><Icon name={p.icon} /></span>
-                  <div><div className="i1">{l(p.title)}</div><div className="i2">{l(p.org)}</div></div>
-                  <span className="yr">{p.year}</span>
-                </div>
-                <p className="proj-txt">{l(p.summary)}</p>
-                <div className="tags">{l(p.tags).map((tag) => <span className="tag" key={tag}>{tag}</span>)}</div>
-              </div>
-            ))}
-          </div>
         </AnimArticle>
 
         <AnimArticle className="card tile t-cert" {...item}>
