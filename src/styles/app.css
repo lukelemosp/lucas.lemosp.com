@@ -158,6 +158,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .seg-opt[aria-checked="true"] { color: var(--accent-text); }
 .seg-opt .icon { width: 15px; height: 15px; position: relative; z-index: 1; }
 .seg-pill { position: absolute; inset: 0; border-radius: 8px; background: var(--surface-solid); box-shadow: var(--shadow-sm); }
+/* Tema + idioma lado a lado; quebram de linha se o sidebar ficar estreito. */
+.prefs { display: flex; flex-wrap: wrap; gap: 8px; }
+.seg-txt > span { position: relative; z-index: 1; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 
 /* ============ stage & views ============ */
@@ -165,7 +168,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .view { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; will-change: opacity, transform; }
 
 /* home */
-.home { height: 100%; padding: 12px 12px 12px 0; display: grid; grid-template-columns: minmax(380px, 0.9fr) minmax(0, 1.1fr); gap: 12px; }
+.home { min-height: 100%; padding: 12px 12px 12px 0; display: grid; grid-template-columns: minmax(380px, 0.9fr) minmax(0, 1.1fr); gap: 12px; }
 .tile { display: flex; flex-direction: column; padding: 20px 24px; min-width: 0; }
 .tile-head { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
 .tile-head .icon { width: 16px; height: 16px; color: var(--accent-text); }
@@ -320,7 +323,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .navbar, .scrim { display: none; }
 
 @media (max-width: 1340px) {
-  .home { grid-template-columns: minmax(0, 1fr); height: auto; padding: 12px 12px 24px 0; }
+  .home { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 12px 12px 24px 0; }
   .profile { min-height: 0; }
   .bento { grid-template-rows: none; }
 }
